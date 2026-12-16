@@ -1,0 +1,10 @@
+{
+  "Name": "Hello World",
+  "Author": "BaalMac",
+  "Version": "1.0.0",
+  "Description": "My first SMAPI mod.",
+  "UniqueID": "YourName.HelloWorld",
+  "EntryDll": "HelloWorld.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": []
+}
